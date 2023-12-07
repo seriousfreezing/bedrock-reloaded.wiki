@@ -2,7 +2,7 @@
 
 ### **Will you be releasing 1.20.3 or 1.20.2?**
 
-NO.
+NO. If the creators of these mods release them for this version, I'll update as soon as possible.
 * 1.20.3 - Still not worth it, many mods that make the Bedrock experience don't work (Like FancyMenu).
 * 1.20.2 - Sodium, Chunks Fade In, Drippy Loading Screen and many other optimization mods don't work.
 
