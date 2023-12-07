@@ -1,1 +1,14 @@
-# Hello, welcome to the information pages about the "Bedrock Reloaded" modpack!
+# FAQ
+
+_Will you have the 1.20.3 or 1.20.2 version?_
+
+NO.
+1.20.3 - Still not worth it, many mods that make the Bedrock experience don't work (Like FancyMenu).
+1.20.2 - Sodium, Chunks Fade In, Drippy Loading Screen and many other optimization mods don't work.
+
+_Why don't you add a mod for compatibility to connect to the Bedrock server?_
+
+There is no mod stable enough for that.
+GeyserMC always crashes when opening Lan.
+ViaVersion I don't think is cool because it allows several other versions, which is not the focus.
+ViaBedrock is still in an unstable state.
