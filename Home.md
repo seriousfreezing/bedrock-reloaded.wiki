@@ -13,3 +13,7 @@ There is no mod stable enough for that. But if you know of any other mod that ma
 * GeyserMC always crashes when opening Lan.
 * ViaVersion I don't think is cool because it allows several other versions, which is not the focus.
 * ViaBedrock is still in an unstable state.
+
+### Why isn't modpack open-source?
+
+In the beginning, this modpack was open-source. I find it annoying to have to publish the source code for every change I make, but if anyone wants the modpack source code, they can call me and I'll send it to them without any problem.
