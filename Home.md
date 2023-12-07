@@ -1,6 +1,6 @@
 # FAQ
 
-### **Will you have the 1.20.3 or 1.20.2 version?**
+### **Will you be releasing 1.20.3 or 1.20.2?**
 
 NO.
 * 1.20.3 - Still not worth it, many mods that make the Bedrock experience don't work (Like FancyMenu).
