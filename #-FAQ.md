@@ -1,5 +1,3 @@
-# FAQ
-
 ### **Will you be releasing 1.20.3 or 1.20.2?**
 
 NO. If the creators of these mods release them for this version, I'll update as soon as possible.
