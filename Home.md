@@ -1,0 +1,1 @@
+# Hello, welcome to the information pages about the "Bedrock Reloaded" modpack!
