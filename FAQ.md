@@ -18,6 +18,6 @@ All these solutions can alert some server's anti-cheater. So be careful!
 ### Support for +32 chunks
 Both solutions are the only ones that are best for this. But be aware that they are not yet mature solutions, and both do not support "Ray-Tracing" mode.
 
-Distant Horizons: This is a good choice for those who want a lot of chunks with low quality, while still having a lot of FPS. At the cost of not having support for chunk animation.
+ * Distant Horizons: This is a good choice for those who want a lot of chunks with low quality, while still having a lot of FPS. At the cost of not having support for chunk animation.
 
-Nvidium: Great choice for those with an nvidia video card. In the case of Nvidium, I haven't tested the animation of chunks, but I can imagine that it doesn't support it either.
+ * Nvidium: Great choice for those with an nvidia video card. In the case of Nvidium, I haven't tested the animation of chunks, but I can imagine that it doesn't support it either.
