@@ -1,5 +1,11 @@
-### **Status on older versions**
-Well, more and more I'm seeing that these versions are being sidelined and it seems that few people are playing them yet. However, if there are any bugs or crashes reported, I'll still fix them.
+### **Update structures**
+I'll only be releasing new features for 3 versions only.
+
+1.18.2 - Last version that had anything big. (LTS-style)
+1.19.4 - Second most current version.
+1.20.4 - Latest version of the game.
+
+Previous versions will only fix reported crashes and bugs, but nothing more.
 
 
 ### Source code
@@ -20,4 +26,4 @@ Both solutions are the only ones that are best for this. But be aware that they 
 
  * Distant Horizons: This is a good choice for those who want a lot of chunks with low quality, while still having a lot of FPS. At the cost of not having support for chunk animation.
 
- * Nvidium: Great choice for those with an nvidia video card. In the case of Nvidium, I haven't tested the animation of chunks, but I can imagine that it doesn't support it either.
+ * Nvidium: Great choice for those with an nvidia video card. There is also no support for animating chunks
