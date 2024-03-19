@@ -1,7 +1,6 @@
 ### **Update structures**
-I'll only be releasing new features for 3 versions only.
+I'll only be releasing new features for 2 versions only.
 
-* 1.18.2 - Last version that had anything big. (LTS-style)
 * 1.19.4 - Second most current version.
 * 1.20.4 - Latest version of the game.
 
