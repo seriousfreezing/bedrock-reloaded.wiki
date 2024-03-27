@@ -14,7 +14,7 @@ In the beginning, this modpack was open-source. I find it annoying to have to pu
 ### **Compatibility with Bedrock servers**
 There is no mod stable enough for that. But if you know of any other mod that makes this possible, let me know!
  * GeyserMC always crashes when opening Lan.
- * ViaVersion I don't think is cool because it allows several other versions, which is not the focus.
+ * ViaFabricPlus I don't think is cool because it allows several other versions, which is not the focus.
  * ViaBedrock is still in an unstable state.
 
 All these solutions can alert some server's anti-cheater. So be careful!
