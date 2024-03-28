@@ -4,7 +4,7 @@ I'll only be releasing new features for 2 versions only.
 * 1.20.4 - Latest version of the game.
 * 1.19.4 - Second most current version. 
 
-Previous versions will only fix reported crashes and bugs, but nothing more.
+For now, the old versions will only be fixed with bugs and crashes. If someone asks me to return a version, I'll do so if there are enough downloads.
 
 
 ### Source code
@@ -12,8 +12,8 @@ In the beginning, this modpack was open-source. I find it annoying to have to pu
 
 
 ### Support for +32 chunks
-Both solutions are the only ones that are best for this. But be aware that they are not yet mature solutions, and both do not support "Ray-Tracing" mode.
+The following solutions are recommended, with a few issues: Both have no support for Ray-Tracing 2.0 mode, no support for chunking animation, and are not yet as mature: no support for many other mods.
 
- * Distant Horizons: This is a good choice for those who want a lot of chunks with low quality, while still having a lot of FPS. At the cost of not having support for chunk animation.
+ * Distant Horizons: It's very good for those who prefer performance and slow generation to quality. 
 
- * Nvidium: Great choice for those with an nvidia video card. There is also no support for animating chunks
+ * Nvidium: This option is only valid for Nvidia graphics cards. This solution is almost perfect, with no loss of quality in the chunks and very fast world generation. (I'll put this in the modpack in the future)
