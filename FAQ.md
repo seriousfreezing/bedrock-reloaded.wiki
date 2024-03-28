@@ -11,15 +11,6 @@ Previous versions will only fix reported crashes and bugs, but nothing more.
 In the beginning, this modpack was open-source. I find it annoying to have to publish the source code for every change I make, but if anyone wants the modpack source code, they can call me and I'll send it to them without any problem.
 
 
-### **Compatibility with Bedrock servers**
-There is no mod stable enough for that. But if you know of any other mod that makes this possible, let me know!
- * GeyserMC always crashes when opening Lan.
- * ViaFabricPlus I don't think is cool because it allows several other versions, which is not the focus.
- * ViaBedrock is still in an unstable state.
-
-All these solutions can alert some server's anti-cheater. So be careful!
-
-
 ### Support for +32 chunks
 Both solutions are the only ones that are best for this. But be aware that they are not yet mature solutions, and both do not support "Ray-Tracing" mode.
 
