@@ -1,8 +1,8 @@
 ### **Update structures**
 I'll only be releasing new features for 2 versions only.
 
-* 1.19.4 - Second most current version.
 * 1.20.4 - Latest version of the game.
+* 1.19.4 - Second most current version. 
 
 Previous versions will only fix reported crashes and bugs, but nothing more.
 
