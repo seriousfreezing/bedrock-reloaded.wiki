@@ -2,12 +2,6 @@ Hello, I know you're here to find out what features or mods can be used to impro
 
 ***
 
-Longer render distance
-
-- Distant Horizons/Nividum -
-These are two very good options in general, although they don't support the "Ray-Tracing" mode or the Chunks animation.
-
-
 Better PBR
 
 - Weed Eater -
