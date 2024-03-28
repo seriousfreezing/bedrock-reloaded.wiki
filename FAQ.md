@@ -17,3 +17,5 @@ The following solutions are recommended, with a few issues: Both have no support
  * Distant Horizons: It's very good for those who prefer performance and slow generation to quality. 
 
  * Nvidium: This option is only valid for Nvidia graphics cards. This solution is almost perfect, with no loss of quality in the chunks and very fast world generation. (I'll put this in the modpack in the future)
+
+ * Bobby/Hold That Chunk/Farsight: They are not optimized at all, they only increase the render distance and need to walk through the chunks to be rendered.
