@@ -1,3 +1,14 @@
+# **🎮Legacy Console Edition**
+If you want to try and get a closer experience to the Legacy Console edition.
+
+[Console Experience](https://www.curseforge.com/minecraft/mc-mods/console-experience)/[Legacy4J](https://modrinth.com/mod/legacy-minecraft): It tries to bring all the features of the Legacy Console edition.
+
+[Console Sounds](https://modrinth.com/mod/consolesounds)/[Legacy Console Sounds](https://modrinth.com/mod/legacy-console-sounds): Both mods feature menu sounds.
+
+[Legacy Reviver](https://modrinth.com/mod/legacy-reviver): It brings some additional details that help your experience.
+
+[LEMClientHelper](https://modrinth.com/mod/lemclienthelper): Improves experience on mini-game servers.
+
 # **🌍32+ Render Distance**
 These are the most recommended solutions for this, but they still have some drawbacks: ❌Ray-Tracing 2.0, ❌Chunks Animation.
 
@@ -8,7 +19,4 @@ These are the most recommended solutions for this, but they still have some draw
  * [Bobby](https://modrinth.com/mod/bobby)/[Hold That Chunk](https://modrinth.com/mod/hold-that-chunk)/[Farsight](https://www.curseforge.com/minecraft/mc-mods/farsight-fabric): It's only worth it if you have a high-end computer, they **don't generate the chunks**.
 
 # **🎨Better RP**
- * Weed Eater: There's no noticeable difference, but it's a solution for those who don't want to use Integrated PBR+.
-
-- Legacy Console Sounds -
-Those who like a more classic Bedrock experience.
+ * [Weed Eater](https://modrinth.com/resourcepack/weed-eater): There's no noticeable difference, but it's a solution for those who don't want to use Integrated PBR+.
