@@ -1,13 +1,13 @@
 # **🎮Legacy Console Edition**
 If you want to try and get a closer experience to the Legacy Console edition.
 
-[Console Experience](https://www.curseforge.com/minecraft/mc-mods/console-experience)/[Legacy4J](https://modrinth.com/mod/legacy-minecraft): It tries to bring all the features of the Legacy Console edition.
+ * [Console Experience](https://www.curseforge.com/minecraft/mc-mods/console-experience)/[Legacy4J](https://modrinth.com/mod/legacy-minecraft): It tries to bring all the features of the Legacy Console edition.
 
-[Console Sounds](https://modrinth.com/mod/consolesounds)/[Legacy Console Sounds](https://modrinth.com/mod/legacy-console-sounds): Both mods feature menu sounds.
+ * [Console Sounds](https://modrinth.com/mod/consolesounds)/[Legacy Console Sounds](https://modrinth.com/mod/legacy-console-sounds): Both mods feature menu sounds.
 
-[Legacy Reviver](https://modrinth.com/mod/legacy-reviver): It brings some additional details that help your experience.
+ * [Legacy Reviver](https://modrinth.com/mod/legacy-reviver): It brings some additional details that help your experience.
 
-[LEMClientHelper](https://modrinth.com/mod/lemclienthelper): Improves experience on mini-game servers.
+ * [LEMClientHelper](https://modrinth.com/mod/lemclienthelper): Improves experience on mini-game servers.
 
 # **🌍32+ Render Distance**
 These are the most recommended solutions for this, but they still have some drawbacks: ❌Ray-Tracing 2.0, ❌Chunks Animation.
