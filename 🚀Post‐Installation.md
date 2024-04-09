@@ -7,10 +7,9 @@ These are the most recommended solutions for this, but they still have some draw
 
  * [Bobby](https://modrinth.com/mod/bobby)/[Hold That Chunk](https://modrinth.com/mod/hold-that-chunk)/[Farsight](https://www.curseforge.com/minecraft/mc-mods/farsight-fabric): It's only worth it if you have a high-end computer, they **don't generate the chunks**.
 
-# **Better PBR**
+# **🎨Better RP**
 
-- Weed Eater -
-This is my recommendation for those who want a PBR more similar to Bedrock. I didn't put it in the modpack because I didn't see a big enough difference to put it in.
+ * Weed Eater: There's no noticeable difference, but it's a solution for those who don't want to use Integrated PBR+.
 
 - Legacy Console Sounds -
 Those who like a more classic Bedrock experience.
