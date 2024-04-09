@@ -3,7 +3,7 @@ If you want to try and get a closer experience to the [Legacy Console Edition](h
 
  * [Console Experience](https://www.curseforge.com/minecraft/mc-mods/console-experience)/[Legacy4J](https://modrinth.com/mod/legacy-minecraft): It tries to bring **all the features** of the Legacy Console edition.
 
- * [Console Sounds](https://modrinth.com/mod/consolesounds)/[Legacy Console Sounds](https://modrinth.com/mod/legacy-console-sounds): Both mods feature **menu sounds**.
+ * [Console Sounds](https://modrinth.com/mod/consolesounds)/[Legacy Console Sounds](https://modrinth.com/mod/legacy-console-sounds): Feature **menu sounds**.
 
  * [Legacy Reviver](https://modrinth.com/mod/legacy-reviver): It brings some **additional details** that help your experience.
 
