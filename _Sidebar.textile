@@ -1,3 +1,3 @@
 * "Home":https://github.com/seriousfreezing/Bedrock-Reloaded/wiki
-* "❓Frequently Asked Questions":https://github.com/seriousfreezing/Bedrock-Reloaded/wiki/FAQ
+* "❓Frequently Asked Questions":https://github.com/seriousfreezing/BedrockReloaded/wiki/%E2%9D%93Frequently-Asked-Questions
 * "Post-Install":https://github.com/seriousfreezing/BedrockReloaded/wiki/Post%E2%80%90install
