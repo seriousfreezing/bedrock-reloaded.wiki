@@ -10,7 +10,7 @@ If you want to try and get a closer experience to the [Legacy Console Edition](h
  * [LEMClientHelper](https://modrinth.com/mod/lemclienthelper): Improves **experience on mini-game servers**.
 
 # **🌍32+ Render Distance**
-These are the most recommended solutions for this, but they still have some drawbacks: ❌Ray-Tracing 2.0, ❌Chunks Animation.
+These are the most recommended solutions for this, but they still have some drawbacks: ❌Ray-Tracing, ❌Chunks Animation.
 
  * [Distant Horizons](https://modrinth.com/mods?q=Distant+Horizons%3A+A+Level+of+Detai): It's a good mod that runs easily on many devices at a cost of: ****Slightly slower generation and lower quality of chunks.****
 
