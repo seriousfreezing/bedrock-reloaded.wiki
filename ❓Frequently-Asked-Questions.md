@@ -1,5 +1,5 @@
 # **🔄🚀Versions to be updated and supported**
-* 1.20.4 - Latest version of the game.
+* 1.20.5 - Latest version of the game.
 * 1.20.1 - LTS version.
 
 **Versions older than 1.20 will only be fixed bugs and crashes.**
