@@ -1,3 +1,14 @@
+# **🛏️Support for Bedrock servers**
+To connect to the Bedrock Edition servers, follow these steps:
+
+1. In the “Play” section, go to the `Servers` tab.
+2. Click on `ViaFabricPlus`
+2. Select `Bedrock 1.XX.XX` from the list.
+3. Click on `Settings`
+4. Go to `Click to set account for Bedrock Edition` and log in with your Microsoft account.
+
+You will then be able to connect to Bedrock servers.
+
 # **🎮Legacy Console Edition**
 If you want to try and get a closer experience to the [Legacy Console Edition](https://minecraft.wiki/w/Legacy_Console_Edition).
 
