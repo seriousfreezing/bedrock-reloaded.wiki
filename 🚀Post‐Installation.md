@@ -9,17 +9,6 @@ To connect to the Bedrock Edition servers, follow these steps:
 
 You will then be able to connect to Bedrock servers.
 
-# **🎮Legacy Console Edition**
-If you want to try and get a closer experience to the [Legacy Console Edition](https://minecraft.wiki/w/Legacy_Console_Edition).
-
- * [Console Experience](https://www.curseforge.com/minecraft/mc-mods/console-experience)/[Legacy4J](https://modrinth.com/mod/legacy-minecraft): It tries to bring **all the features** of this edition.
-
- * [Console Sounds](https://modrinth.com/mod/consolesounds)/[Legacy Console Sounds](https://modrinth.com/mod/legacy-console-sounds): Feature **menu sounds**.
-
- * [Legacy Reviver](https://modrinth.com/mod/legacy-reviver): It brings some **additional details** that help your experience.
-
- * [LEMClientHelper](https://modrinth.com/mod/lemclienthelper): Improves **experience on mini-game servers**.
-
 # **🌍32+ Render Distance**
 These are the most recommended solutions for this, but they still have some drawbacks: ❌Ray-Tracing, ❌Chunks Animation.
 
