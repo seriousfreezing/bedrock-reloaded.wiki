@@ -10,9 +10,9 @@ To connect to the Bedrock Edition servers, follow these steps:
 You will then be able to connect to Bedrock servers.
 
 # **🌍32+ Render Distance**
-These are the most recommended solutions for this, but they still have some drawbacks: ❌Ray-Tracing, ❌Chunks Animation.
+This section is recommended for people who don't have an NVIDIA video card but want to have an increase in chunks. The solutions below will have some drawbacks: ❌Ray-Tracing, ❌Chunks Animation.
 
- * [Distant Horizons](https://modrinth.com/mods?q=Distant+Horizons%3A+A+Level+of+Detai): If you don't have a Nvidia GPU, it's a good solution that will run on many devices at the cost of: ****Slightly slower generation and lower quality of chunks.****
+ * [Distant Horizons](https://modrinth.com/mods?q=Distant+Horizons%3A+A+Level+of+Detai): It's a good solution that will run on many devices at the cost of: ****Slightly slower generation and lower quality of chunks.****
 
  * [Bobby](https://modrinth.com/mod/bobby)/[Hold That Chunk](https://modrinth.com/mod/hold-that-chunk)/[Farsight](https://www.curseforge.com/minecraft/mc-mods/farsight-fabric): It's only worth it if you have a high-end computer, they **don't generate the chunks**.
 
