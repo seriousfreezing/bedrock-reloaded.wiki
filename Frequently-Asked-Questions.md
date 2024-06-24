@@ -1,5 +1,5 @@
 # **🔄🚀Versions to be updated and supported**
-* 1.20.6 - Latest version of the game;
+* 1.21 - Latest version of the game;
 * 1.20.1 - LTS version, fixes only.
 
 # **🌐Why isn't modpack open-source?**
