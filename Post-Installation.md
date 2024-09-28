@@ -18,4 +18,4 @@ _Each launcher does this step differently, so I recommend you look up `(name of 
  * [Nvidium](https://modrinth.com/mod/nvidium): It's a good solution that only works on recent NVIDIA graphics cards and has maximum chunks quality, at the cost of: ****❌Ray-Tracing, ❌Chunks Animation.****
 
 # **🎨Better PBR**
- * [Weed Eater](https://modrinth.com/resourcepack/weed-eater): This resourcepack adds Ray-Tracing's PBR from the Bedrock Edition. There is no noticeable difference compared to the integrated PBR+ already used in the modpack. Maybe someday I'll add this solution.
+ * [Weed Eater](https://modrinth.com/resourcepack/weed-eater): This resourcepack adds Ray-Tracing's PBR from the Bedrock Edition. Maybe someday I'll add this solution.
