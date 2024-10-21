@@ -17,5 +17,7 @@ _Each launcher does this step differently, so I recommend you look up `(name of 
 # **🌍32+ Render Distance**
  * [Nvidium](https://modrinth.com/mod/nvidium): It's a good solution that only works on recent NVIDIA graphics cards and has maximum chunks quality, at the cost of: ****❌Ray-Tracing, ❌Chunks Animation.****
 
-# **🎨Better PBR**
- * [Weed Eater](https://modrinth.com/resourcepack/weed-eater): This resourcepack adds Ray-Tracing's PBR from the Bedrock Edition. Maybe someday I'll add this solution.
+# **🎨PBR Materials**
+ * [Weed Eater](https://modrinth.com/resourcepack/weed-eater): This resourcepack brings the PBR materials from the Bedrock edition, but enlarged to avoid problems with Mojang's EULA. 
+
+I won't add it to the modpack because there's no way to avoid the EULA without having to install it manually with the script mentioned in the resourcepack itself.
