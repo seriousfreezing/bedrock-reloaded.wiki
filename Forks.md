@@ -3,7 +3,7 @@
 > [!TIP]
 > [Read this summary of our license for a better understanding.](https://www.tldrlegal.com/license/gnu-general-public-license-v3-gpl-3)
 
-# ⚠️ Required actions
+# ⚠️ Requirements
 - ✅ If you use any files from my modpack, credit me on your modpack page;
   * Optional: Put the link to my modpack I'd be very grateful.
 - ❌ Do not use the files listed below, no use of any kind is allowed.
@@ -26,6 +26,7 @@
 
 # 🌟 Recommendations
 - Use my interfaces, they can be a great basis for your modpack;
-- I don't recommend using the resourcepacks entirely in your modpack, because there are assets that aren't mine and I don't know how the license for these assets would be for other modpacks.
+- Don't use the resourcepacks/datapacks entirely in your modpack.
+  * Many of the used ones aren't mine and I don't know what the license is like.
 
 > If you have any questions or suggestions, please use the Issues tab of the repository for more information.
