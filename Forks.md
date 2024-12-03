@@ -32,9 +32,9 @@ If you've come to this page, it's probably because you want to create a fork bas
 
 | 📌 Applies To |
 | ------------- |
+| ./datapacks/bedrock-combat-1.0+1.21.zip  |
 | ./datapacks/BedrockDamage.zip  |
 | ./datapacks/more-compostable-items-v1-3-1.zip  |
-| ./datapacks/bedrock-combat-1.0+1.21.zip  |
 | ./resourcepacks/Bedrocking.zip  |
 
 - In the case of `Bedrocking.zip`, there are assets that are mine and others that aren't. **I recommend that you read the `credits.txt` or contact me.**
