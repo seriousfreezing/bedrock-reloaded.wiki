@@ -15,9 +15,13 @@ Add the mod [Concurrent Chunk Management Engine](https://modrinth.com/mod/c2me-f
 _Each launcher does this step differently, so I recommend you look up `(name of your launcher) how to add mods.`_
 
 # **🌍32+ Render Distance**
- * [Nvidium](https://modrinth.com/mod/nvidium): It's a good solution that only works on recent NVIDIA graphics cards and has maximum chunks quality, at the cost of: ****❌Ray-Tracing, ❌Chunks Animation.****
+If you don't like the current solution from Distant Horizons, there is another viable solution.
+
+ * [Nvidium:](https://modrinth.com/mod/nvidium) It's a good solution that **only works on recent NVIDIA graphics cards** and has **maximum chunks quality**, at the cost of:
+   - ❌ Incompatibility with C2ME;
+   - ❌ Latest version of Sodium;
+   - ❌ Shaders.
 
 # **🎨PBR Materials**
- * [Weed Eater](https://modrinth.com/resourcepack/weed-eater): This resourcepack brings the PBR materials from the Bedrock edition, but enlarged to avoid problems with Mojang's EULA. 
-
-I won't add it to the modpack because there's no way to avoid the EULA without having to install it manually with the script mentioned in the resourcepack itself.
+ * [Weed Eater:](https://modrinth.com/resourcepack/weed-eater) This resourcepack brings the PBR materials from the Bedrock edition, but enlarged to avoid problems with Mojang's EULA. 
+   * I won't add it to the modpack as it would require the user to run the script maunally.
