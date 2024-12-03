@@ -1,11 +1,13 @@
-**If you've come to this page, it's probably because you want to create a fork based on or using assets from my modpack, and this is a great place to find out what you can and can't use.**
+If you've come to this page, it's probably because you want to create a fork based on or using assets from my modpack, and this is a great place to find out what you can and can't use.
+
+**If you have any questions or suggestions, please use the Issues tab of the repository for more information.**
 
 > [!TIP]
 > [Read this summary of our license for a better understanding.](https://www.tldrlegal.com/license/gnu-general-public-license-v3-gpl-3)
 
 # ⚠️ Requirements
 - ✅ If you use any files from my modpack, credit me on your modpack page;
-  * Optional: Put the link to my modpack I'd be very grateful.
+  * Optional: Put the link to my modpack, I'd be very grateful.
 - ❌ Do not use the files listed below, no use of any kind is allowed.
 
 | ❌ DON'T USE |
@@ -29,4 +31,8 @@
 - Don't use the resourcepacks/datapacks entirely in your modpack.
   * Many of the used ones aren't mine and I don't know what the license is like.
 
-> If you have any questions or suggestions, please use the Issues tab of the repository for more information.
+# 🍴 Forks
+This section is for modpacks that are based on or forks of this modpack.
+- [Bedrock Edition](https://modrinth.com/modpack/bedrock-edition) by [SoftwareDevKit](https://modrinth.com/user/SoftwareDevKit)
+- [Bedrock Edition: Renew](https://modrinth.com/modpack/bedrock-edition-modpack) by [Anakama](https://modrinth.com/user/Anakama)
+- [Bedrock Reloaded Extra](https://modrinth.com/modpack/bedrock-reloaded-extra) by [NoobTrieu](https://modrinth.com/user/NoobTrieu)
