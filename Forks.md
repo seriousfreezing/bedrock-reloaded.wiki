@@ -8,9 +8,14 @@
   * "./config/fancymenu/assets/icons/accessibility.png"
   * "./config/fancymenu/assets/icons/achievements.png"
   * "./config/fancymenu/assets/icons/avatar.png"
-  * "./config/fancymenu/assets/icons/accessibility.png"
-  * "./config/fancymenu/assets/icons/accessibility.png"
-  * "./config/fancymenu/assets/icons/accessibility.png"
+  * "./config/fancymenu/assets/icons/feedback.png"
+  * "./config/fancymenu/assets/icons/general.png"
+  * "./config/fancymenu/assets/icons/language.png"
+  * "./config/fancymenu/assets/icons/screenshots.png"
+  * "./config/fancymenu/assets/icons/server.png"
+  * "./config/fancymenu/assets/icons/social.png"
+  * "./config/fancymenu/assets/icons/sound.png"
+  * "./config/fancymenu/assets/icons/video.png"
 
 ### Optional actions:
 - If you want to use my interfaces, I recommend it because it is very similar to Bedrock and can be a good base for your modpack.
