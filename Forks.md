@@ -3,7 +3,7 @@ If you've come to this page, it's probably because you want to create a fork bas
 **If you have any questions or suggestions, please use the Issues tab of the repository for more information.**
 
 > [!TIP]
-> [Read this summary of our license for a better understanding.](https://www.tldrlegal.com/license/gnu-general-public-license-v3-gpl-3)
+> Read this summary of our [license](https://www.tldrlegal.com/license/gnu-general-public-license-v3-gpl-3) for a better understanding.
 
 # ⚠️ Requirements
 - ✅ If you use any files from my modpack, credit me on your modpack page;
@@ -27,9 +27,15 @@ If you've come to this page, it's probably because you want to create a fork bas
 | ./config/fancymenu/assets/icons/video.png  |
 
 # 🌟 Recommendations
-- Use my interfaces, they can be a great basis for your modpack;
 - Don't use the resourcepacks/datapacks entirely in your modpack.
   * Many of the used ones aren't mine and I don't know what the license is like.
+
+| Valid for |
+| ------------- |
+| ./datapacks/BedrockDamage.zip  |
+| ./datapacks/more-compostable-items-v1-3-1.zip  |
+| ./datapacks/bedrock-combat-1.0+1.21.zip  |
+| ./resourcepacks/Bedrocking.zip  |
 
 # 🍴 Forks
 This section is for modpacks that are based on or forks of this modpack.
