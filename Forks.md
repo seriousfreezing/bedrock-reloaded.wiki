@@ -27,18 +27,20 @@ If you've come to this page, it's probably because you want to create a fork bas
 | ./config/fancymenu/assets/icons/video.png  |
 
 # 🌟 Recommendations
-- Don't use the resourcepacks/datapacks entirely in your modpack.
+- Don't use some datapacks/resourcepacks in your project.
   * Many of the used ones aren't mine and I don't know what the license is like.
 
-| Valid for |
+| 📌 Applies To |
 | ------------- |
 | ./datapacks/BedrockDamage.zip  |
 | ./datapacks/more-compostable-items-v1-3-1.zip  |
 | ./datapacks/bedrock-combat-1.0+1.21.zip  |
 | ./resourcepacks/Bedrocking.zip  |
 
+- In the case of `Bedrocking.zip`, there are assets that are mine and others that aren't. **I recommend that you read the `credits.txt` or contact me.**
+
 # 🍴 Forks
-This section is for modpacks that are based on or forks of this modpack.
+This section is for modpacks that are based on or forks of my modpack. 
 - [Bedrock Edition: Renew](https://modrinth.com/modpack/bedrock-edition-modpack) by [Anakama](https://modrinth.com/user/Anakama)
 - Bedrock Parity by Jonaykon (If you are the creator, please credit me.)
 - [Bedrock Reloaded Extra](https://modrinth.com/modpack/bedrock-reloaded-extra) by [NoobTrieu](https://modrinth.com/user/NoobTrieu)
