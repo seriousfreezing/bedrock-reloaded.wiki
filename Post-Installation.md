@@ -8,11 +8,16 @@ To connect to the Bedrock Edition servers, follow these steps:
 5. You'll then be ready to connect to Bedrock edition servers.
 
 # **🚀Increased FPS**
-This section is dedicated to players who want a little more performance. 
+This section is dedicated to players who want more performance. In my tests, the average FPS was increased by 37% (5% better than Bedrock).
 
-Add the mod [Concurrent Chunk Management Engine](https://modrinth.com/mod/c2me-fabric) and [Very Many Players](https://modrinth.com/mod/vmp-fabric).
+To get these improvements add the mod [Concurrent Chunk Management Engine](https://modrinth.com/mod/c2me-fabric) and [Very Many Players](https://modrinth.com/mod/vmp-fabric). 
+I won't add it to the modpack because it's incompatible with some mods and unstable in some scenarios. 
 
-_Each launcher does this step differently, so I recommend you look up `(name of your launcher) how to add mods.`_
+Don't know how to add a mod? Here are some articles:
+- [CurseForge Launcher](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/247/How-to-add-and-remove-mods-from-a-CurseForge-modpack.html)
+- [GDLauncher](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/327/How-to-add-and-remove-mods-on-a-GDLauncher-modpack.html)
+- [Modrinth Launcher](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/571/How-to-add-and-remove-mods-from-a-Modrinth-modpack.html)
+- [Prism Launcher](https://prismlauncher.org/wiki/getting-started/download-mods/)
 
 # **🌍32+ Render Distance**
 If you don't like the current solution from Distant Horizons, there is another viable solution.
@@ -25,5 +30,5 @@ If you don't like the current solution from Distant Horizons, there is another v
 # **🎨PBR Materials**
 If you don't like the Integrated PBR+ from Complementary Shaders, I'd recommend another option that's not as viable but much closer to Bedrock.
 
-[Weed Eater:](https://modrinth.com/resourcepack/weed-eater) This resourcepack brings the PBR materials from the Bedrock edition, but enlarged to avoid problems with Mojang's EULA. 
+[Weed Eater:](https://modrinth.com/resourcepack/weed-eater) This resourcepack brings the PBR materials from the Bedrock edition, but **enlarged to avoid problems with Mojang's EULA**. 
 - I won't add it to the modpack as it would require the user to run the script maunally.
