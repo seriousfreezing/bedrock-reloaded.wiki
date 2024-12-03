@@ -33,6 +33,6 @@ If you've come to this page, it's probably because you want to create a fork bas
 
 # 🍴 Forks
 This section is for modpacks that are based on or forks of this modpack.
-- [Bedrock Edition](https://modrinth.com/modpack/bedrock-edition) by [SoftwareDevKit](https://modrinth.com/user/SoftwareDevKit)
 - [Bedrock Edition: Renew](https://modrinth.com/modpack/bedrock-edition-modpack) by [Anakama](https://modrinth.com/user/Anakama)
+- Bedrock Parity by Jonaykon (If you are the creator, please credit me.)
 - [Bedrock Reloaded Extra](https://modrinth.com/modpack/bedrock-reloaded-extra) by [NoobTrieu](https://modrinth.com/user/NoobTrieu)
