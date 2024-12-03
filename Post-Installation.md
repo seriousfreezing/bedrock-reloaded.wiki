@@ -17,10 +17,10 @@ _Each launcher does this step differently, so I recommend you look up `(name of 
 # **🌍32+ Render Distance**
 If you don't like the current solution from Distant Horizons, there is another viable solution.
 
- * [Nvidium:](https://modrinth.com/mod/nvidium) It's a good solution that **only works on recent NVIDIA graphics cards** and has **maximum chunks quality**, at the cost of:
-   - ❌ Incompatibility with C2ME;
-   - ❌ Latest version of Sodium;
-   - ❌ Shaders.
+[Nvidium:](https://modrinth.com/mod/nvidium) It's a good solution that **only works on recent NVIDIA graphics cards** and has **maximum chunks quality**, at the cost of:
+- ❌ Incompatibility with C2ME;
+- ❌ Latest version of Sodium;
+- ❌ Shaders.
 
 # **🎨PBR Materials**
  * [Weed Eater:](https://modrinth.com/resourcepack/weed-eater) This resourcepack brings the PBR materials from the Bedrock edition, but enlarged to avoid problems with Mojang's EULA. 
