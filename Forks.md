@@ -6,6 +6,8 @@
   * "./config/fancymenu/assets/bg/bt_market.gif"
   * "./config/fancymenu/assets/bg/bt_market_hover.gif"
   * "./config/fancymenu/assets/icons/accessibility.png"
+  * "./config/fancymenu/assets/icons/achievements.png"
+  * "./config/fancymenu/assets/icons/avatar.png"
   * "./config/fancymenu/assets/icons/accessibility.png"
   * "./config/fancymenu/assets/icons/accessibility.png"
   * "./config/fancymenu/assets/icons/accessibility.png"
