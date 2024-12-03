@@ -8,7 +8,7 @@ To connect to the Bedrock Edition servers, follow these steps:
 5. You'll then be ready to connect to Bedrock edition servers.
 
 # **🚀Increased FPS**
-This section is interesting if you want even more performance in your game. However, it will be more unstable and less compatibility with other mods.
+This section is dedicated to players who want a little more performance. 
 
 Add the mod [Concurrent Chunk Management Engine](https://modrinth.com/mod/c2me-fabric) and [Very Many Players](https://modrinth.com/mod/vmp-fabric).
 
