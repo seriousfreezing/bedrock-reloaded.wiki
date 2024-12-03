@@ -23,5 +23,7 @@ If you don't like the current solution from Distant Horizons, there is another v
 - ❌ Shaders.
 
 # **🎨PBR Materials**
- * [Weed Eater:](https://modrinth.com/resourcepack/weed-eater) This resourcepack brings the PBR materials from the Bedrock edition, but enlarged to avoid problems with Mojang's EULA. 
-   * I won't add it to the modpack as it would require the user to run the script maunally.
+If you don't like the Integrated PBR+ from Complementary Shaders, I'd recommend another option that's not as viable but much closer to Bedrock.
+
+[Weed Eater:](https://modrinth.com/resourcepack/weed-eater) This resourcepack brings the PBR materials from the Bedrock edition, but enlarged to avoid problems with Mojang's EULA. 
+- I won't add it to the modpack as it would require the user to run the script maunally.
