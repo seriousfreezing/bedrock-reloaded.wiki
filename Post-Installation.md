@@ -14,7 +14,7 @@ This section is dedicated to players who want more performance. In my tests, the
   - Both will already be preconfigured, thanks to the Simply Optimized;
   - I won't add it to the modpack because it's incompatible with some mods and unstable in some scenarios.
 
-Don't know how to add a mod? Here are some articles:
+**Don't know how to add a mod?**
 - [CurseForge Launcher](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/247/How-to-add-and-remove-mods-from-a-CurseForge-modpack.html)
 - [GDLauncher](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/327/How-to-add-and-remove-mods-on-a-GDLauncher-modpack.html)
 - [Modrinth Launcher](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/571/How-to-add-and-remove-mods-from-a-Modrinth-modpack.html)
