@@ -1,5 +1,7 @@
 **If you've come to this page, it's probably because you want to create a fork based on or using assets from my modpack, and this is a great place to find out what you can and can't use.**
 
+> [I strongly recommend that you read our license for what will affect your modpack.](https://www.tldrlegal.com/license/gnu-general-public-license-v3-gpl-3)
+
 ### Required actions:
 - If you use any assets or files from my modpack, please credit me in a visible way, either on the modrinth/curseforge page - this way I'll know that it was taken from my modpack and that there was a retribution (optional: if you put the link to my modpack I'd be very grateful).
 - Don't use the assets marked down here, as they have a non-permissive license, no matter what you use them for.
