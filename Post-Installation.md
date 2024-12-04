@@ -1,4 +1,5 @@
 # **🛏️Support for Bedrock servers**
+This section hasn't been tested that much and I don't know if it really works. But in theory, you'll have better compatibility when connecting to Bedrock servers.
 To connect to the Bedrock Edition servers, follow these steps:
 1. In the “Play” button, go to the `Servers` tab;
 2. Click on `ViaFabricPlus`;
