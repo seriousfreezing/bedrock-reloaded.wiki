@@ -26,4 +26,4 @@ If you don't like the Integrated PBR+ from Complementary Shaders, I'd recommend 
 - I won't add it to the modpack as it would require the user to run the script maunally.
 
 # 🔗 External links
-- **[🛏️Support for Bedrock servers](https://github.com/ViaVersion/ViaFabricPlus/blob/main/docs/USAGE.md#bedrock-edition)**
+- [🛏️Support for Bedrock servers](https://github.com/ViaVersion/ViaFabricPlus/blob/main/docs/USAGE.md#bedrock-edition)
