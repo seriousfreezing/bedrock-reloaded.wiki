@@ -9,4 +9,3 @@
   * [🚀 Increased FPS](https://github.com/seriousfreezing/BedrockReloaded/wiki/Post-Installation#-increased-fps)
   * [🎨 PBR Materials](https://github.com/seriousfreezing/BedrockReloaded/wiki/Post-Installation#-pbr-materials)
   * [🔗 External links](https://github.com/seriousfreezing/BedrockReloaded/wiki/Post-Installation#-external-links)
-    * [🛏️Support for Bedrock servers](https://github.com/seriousfreezing/BedrockReloaded/wiki/Post-Installation#%EF%B8%8Fsupport-for-bedrock-servers)
