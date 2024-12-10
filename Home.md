@@ -1,4 +1,4 @@
-### Bedrock Reloaded is a modpack that tries to **bring as much of the Bedrock edition experience to Java** as possible!
+**Bedrock Reloaded is a modpack that tries to bring as much of the Bedrock edition experience to Java as possible!**
 
 Use the sidebar to navigate the other tabs of the wiki!
 ***
