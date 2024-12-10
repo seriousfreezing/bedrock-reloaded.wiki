@@ -10,8 +10,7 @@
 These are versions that are under active development and will be supported.
 
 ### ⏳ LTS (Long-term Support)
-These are versions that will only receive support and bug fixes.
-This only applies to each major update and to versions with a lot of community activity.
+These are versions that will only receive support and bug fixes. This only applies to each major update and with greater activity by the community.
 
 ### ⚠️ Depreciated
 These versions are historical and will not receive any official updates or support.
