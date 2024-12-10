@@ -6,25 +6,27 @@ If you've come to this page, it's probably because you want to create a fork bas
 > Read this summary of our [license](https://www.tldrlegal.com/license/gnu-general-public-license-v3-gpl-3) for a better understanding.
 
 # ⚠️ Requirements
-- ✅ If you use any files from my modpack, credit me on your modpack page;
-  * Optional: Put the link to my modpack, I'd be very grateful.
-- ❌ Do not use the files listed below, no use of any kind is allowed.
+- ✅ If you use any files from my modpack, credit me on your modpack page:
+  - [SeriousFreezing (Developer)](https://modrinth.com/user/SeriousFreezing)
+  - [Mp3Rosa (Artist)](https://www.instagram.com/_mp3rosa_)
 
-| ❌ DON'T USE |
-| ------------- |
-| ./config/fancymenu/assets/bg/bt_market.gif  |
-| ./config/fancymenu/assets/bg/bt_market_hover.gif  |
-| ./config/fancymenu/assets/icons/accessibility.png  |
-| ./config/fancymenu/assets/icons/achievements.png  |
-| ./config/fancymenu/assets/icons/avatar.png |
-| ./config/fancymenu/assets/icons/feedback.png  |
-| ./config/fancymenu/assets/icons/general.png  |
-| ./config/fancymenu/assets/icons/language.png  |
-| ./config/fancymenu/assets/icons/screenshots.png |
-| ./config/fancymenu/assets/icons/server.png  |
-| ./config/fancymenu/assets/icons/social.png  |
-| ./config/fancymenu/assets/icons/sound.png  |
-| ./config/fancymenu/assets/icons/video.png  |
+- In the case of some arts, it is licensed under [Creative Commons Attribution NonCommercial NoDerivs](https://www.tldrlegal.com/license/creative-commons-attribution-noncommercial-noderivs-cc-nc-nd), which indicates that:
+  - ❌ Commercial use;
+  - ❌ Modification.
+
+|📌 Applies To|
+|-|
+|./config/fancymenu/assets/icons/accessibility.png|
+|./config/fancymenu/assets/icons/achievements.png|
+|./config/fancymenu/assets/icons/avatar.png|
+|./config/fancymenu/assets/icons/feedback.png|
+|./config/fancymenu/assets/icons/general.png|
+|./config/fancymenu/assets/icons/language.png|
+|./config/fancymenu/assets/icons/screenshots.png|
+|./config/fancymenu/assets/icons/server.png|
+|./config/fancymenu/assets/icons/social.png|
+|./config/fancymenu/assets/icons/sound.png|
+|./config/fancymenu/assets/icons/video.png|
 
 # 🌟 Recommendations
 - Don't use some datapacks/resourcepacks in your project.
@@ -34,7 +36,6 @@ If you've come to this page, it's probably because you want to create a fork bas
 | ------------- |
 | ./datapacks/bedrock-combat-1.0+1.21.zip  |
 | ./datapacks/BedrockDamage.zip  |
-| ./datapacks/more-compostable-items-v1-3-1.zip  |
 | ./resourcepacks/Bedrocking.zip  |
 
 - In the case of `Bedrocking.zip`, there are assets that are mine and others that aren't. **I recommend that you read the `credits.txt` or contact me.**
