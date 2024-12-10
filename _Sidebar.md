@@ -7,7 +7,6 @@
   * [🔄 Update frequency](https://github.com/seriousfreezing/BedrockReloaded/wiki/Versions#-update-frequency)
   * [⚙️ Update Structure](https://github.com/seriousfreezing/BedrockReloaded/wiki/Versions#%EF%B8%8F-update-structure)
   * [💬 Support](https://github.com/seriousfreezing/BedrockReloaded/wiki/Versions#-support)
-
 * [Post Installation](https://github.com/seriousfreezing/BedrockReloaded/wiki/Post-Installation)
   * [🌍 32+ Render Distance](https://github.com/seriousfreezing/BedrockReloaded/wiki/Post-Installation#-32-render-distance)
   * [🚀 Increased FPS](https://github.com/seriousfreezing/BedrockReloaded/wiki/Post-Installation#-increased-fps)
