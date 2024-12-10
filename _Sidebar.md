@@ -3,7 +3,11 @@
   * [⚠️ Requirements](https://github.com/seriousfreezing/BedrockReloaded/wiki/Forks#%EF%B8%8F-requirements)
   * [🌟 Recommendations](https://github.com/seriousfreezing/BedrockReloaded/wiki/Forks#-recommendations)
   * [🍴 Forks](https://github.com/seriousfreezing/BedrockReloaded/wiki/Forks#-forks)
-* [🔄 Versions](https://github.com/seriousfreezing/BedrockReloaded/wiki/%F0%9F%94%84-Versions)
+* [Versions](https://github.com/seriousfreezing/BedrockReloaded/wiki/Versions)
+  * [🔄 Update frequency](https://github.com/seriousfreezing/BedrockReloaded/wiki/Versions#-update-frequency)
+  * [⚙️ Update Structure](https://github.com/seriousfreezing/BedrockReloaded/wiki/Versions#%EF%B8%8F-update-structure)
+  * [💬 Support](https://github.com/seriousfreezing/BedrockReloaded/wiki/Versions#-support)
+
 * [Post Installation](https://github.com/seriousfreezing/BedrockReloaded/wiki/Post-Installation)
   * [🌍 32+ Render Distance](https://github.com/seriousfreezing/BedrockReloaded/wiki/Post-Installation#-32-render-distance)
   * [🚀 Increased FPS](https://github.com/seriousfreezing/BedrockReloaded/wiki/Post-Installation#-increased-fps)
