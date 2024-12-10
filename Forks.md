@@ -6,11 +6,12 @@ If you've come to this page, it's probably because you want to create a fork bas
 > Read this summary of our [license](https://www.tldrlegal.com/license/gnu-general-public-license-v3-gpl-3) for a better understanding.
 
 # ⚠️ Requirements
-- ✅ If you use any files from my modpack, credit me on your modpack page:
-  - [SeriousFreezing (Developer)](https://modrinth.com/user/SeriousFreezing)
-  - [Mp3Rosa (Artist)](https://www.instagram.com/_mp3rosa_)
+- ✅ If you use any files from my modpack, credit us on your modpack page:
+  - [SeriousFreezing](https://modrinth.com/user/SeriousFreezing)
+  - [Mp3Rosa](https://www.instagram.com/_mp3rosa_)
 
 - In the case of some arts, it is licensed under [Creative Commons Attribution NonCommercial NoDerivs](https://www.tldrlegal.com/license/creative-commons-attribution-noncommercial-noderivs-cc-nc-nd), which indicates that:
+  - ✅ **Mp3Rosa** must be credited;
   - ❌ Commercial use;
   - ❌ Modification.
 
@@ -43,5 +44,5 @@ If you've come to this page, it's probably because you want to create a fork bas
 # 🍴 Forks
 This section is for modpacks that are based on or forks of my modpack. 
 - [Bedrock Edition: Renew](https://modrinth.com/modpack/bedrock-edition-modpack) by [Anakama](https://modrinth.com/user/Anakama)
-- Bedrock Parity by Jonaykon (If you are the creator, please credit me.)
+- Bedrock Parity by Jonaykon **(If you are the creator, please credit me.)**
 - [Bedrock Reloaded Extra](https://modrinth.com/modpack/bedrock-reloaded-extra) by [NoobTrieu](https://modrinth.com/user/NoobTrieu)
