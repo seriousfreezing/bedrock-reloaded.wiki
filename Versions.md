@@ -3,7 +3,8 @@ This section describes how our support works.
 
 |Minecraft|Fabric|
 -|-
-|1.21.1|✅|
+|1.21.4|✅|
+|1.21.1|⚠️|
 |1.20.4-1.20.6|⚠️|
 |1.20.1|⏳|
 |1.19.4 and older|⚠️|
