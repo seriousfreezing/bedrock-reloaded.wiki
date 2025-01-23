@@ -1,6 +1,7 @@
 * [Home](https://github.com/seriousfreezing/Bedrock-Reloaded/wiki)
-* [Forks](https://github.com/seriousfreezing/BedrockReloaded/wiki/Forks)
+* [Forking Guidelines](https://github.com/seriousfreezing/BedrockReloaded/wiki/Forking-Guidelines)
   * [⚠️ Requirements](https://github.com/seriousfreezing/BedrockReloaded/wiki/Forks#%EF%B8%8F-requirements)
+  * [📂 Specific Assets](https://github.com/seriousfreezing/BedrockReloaded/wiki/Forking-Guidelines#-specific-assets)
   * [🌟 Recommendations](https://github.com/seriousfreezing/BedrockReloaded/wiki/Forks#-recommendations)
   * [🍴 Forks](https://github.com/seriousfreezing/BedrockReloaded/wiki/Forks#-forks)
 * [Post Installation](https://github.com/seriousfreezing/BedrockReloaded/wiki/Post-Installation)
