@@ -34,6 +34,6 @@ These mods provide **visual improvements** that don’t significantly affect gam
 But are worth considering for those seeking a **more refined experience.**
 
 - [**Mica**](https://modrinth.com/mod/mica)  
-Allows customization of the title bar, but only for Windows 11.
-- [**Weed Eater**](https://modrinth.com/resourcepack/weed-eater)  
+Allows customization of the titlebar, but Windows 11 only.
+- [**Weed Eater**](https://modrinth.com/resourcepack/weed-eater) (Resource Pack)  
 Brings Bedrock's PBR textures, but requires manual installation.
