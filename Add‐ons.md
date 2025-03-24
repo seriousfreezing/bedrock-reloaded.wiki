@@ -1,5 +1,5 @@
 This page highlights optional additions for Bedrock Reloaded that can **improve your experience.**  
-If you're unsure how to add mods, check out the articles below for guidance.
+If you're unsure how to add mods, **check out the articles below for guidance.**
 - [**CurseForge Launcher**](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/247/How-to-add-and-remove-mods-from-a-CurseForge-modpack.html)
 - [**GDLauncher**](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/327/How-to-add-and-remove-mods-on-a-GDLauncher-modpack.html)
 - [**Modrinth Launcher**](https://www.bisecthosting.com/clients/index.php?rp=/knowledgebase/571/How-to-add-and-remove-mods-from-a-Modrinth-modpack.html)
